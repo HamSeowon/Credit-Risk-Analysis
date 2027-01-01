@@ -12,7 +12,7 @@ An analysis of 1.05 million US home loans (a sample of about 50,000 per year) us
 2. **Credit score separates risk best.** Its information value (0.70) is over three times that of DTI (0.21) or LTV (0.20), and it ranks first in every era. Across FICO × LTV groups, 12-month default rates run from 0.08% to 4.8%, a 57x difference. ([notebook C](notebooks/C_risk_drivers.ipynb))
 3. **The first year hides most of the risk.** Of 2007 loans, 1.1% defaulted within 12 months but 15.7% within 10 years. ([notebook B](notebooks/B_vintage.ipynb))
 4. **Mortgage insurance reverses the loss ranking.** For 2005–2008 loans with LTV 91–95, the loss was 60% of the balance before insurance and 33% after. That is lower than the 54% on LTV 61–80 loans, which carry almost no insurance. ([notebook D](notebooks/D_loss.ipynb))
-5. **Hurricanes explain most of the 2017 jump in early defaults.** 2017 loans defaulted in their first year 2.5 times as often as 2016 loans. Removing disaster-flagged defaults closes 64% of that gap; the rest is not fully explained. ([notebook H](notebooks/H_2017.ipynb))
+5. **Hurricanes explain most of the 2017 jump in early defaults.** 2017 loans defaulted in their first year 2.5 times as often as 2016 loans. Removing disaster-flagged defaults closes 64% of that gap; the rest is not fully explained. ([notebook E](notebooks/E_2017_case_study.ipynb))
 
 ![Cumulative default rate by vintage](results/analysis/B_vintage_curves.png)
 

@@ -81,7 +81,7 @@ con.execute(f"""
                    FILTER (WHERE age <= 12)                      AS disaster_12m,
                MAX(CASE WHEN disaster_flag = 'Y' THEN 1 ELSE 0 END)
                    FILTER (WHERE age <= 12 AND dlq >= 3)         AS disaster_dlq_12m,
-               -- The old definition based on the raw loan_age. Kept only so notebook H can compare the two.
+               -- The old definition based on the raw loan_age. Kept only so notebook E can compare the two.
                COALESCE(MAX(dlq) FILTER (WHERE raw_loan_age <= 12) >= 3, FALSE) AS default_12m_loan_age,
                MAX(CASE WHEN disaster_flag = 'Y' THEN 1 ELSE 0 END)
                    FILTER (WHERE raw_loan_age <= 12 AND dlq >= 3) AS disaster_dlq_12m_loan_age,
