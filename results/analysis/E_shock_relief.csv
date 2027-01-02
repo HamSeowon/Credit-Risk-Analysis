@@ -1,0 +1,7 @@
+defaulted_in,at_default,defaults,loss_exits,loss_exit_pct,median_fico,median_ltv,hpi_change_48m_pct
+"Hurricanes (FL, TX)",in relief,458.0,2.0,0.43668122270742354,702.0,80.0,48.42190784781084
+"Hurricanes (FL, TX)",not in relief,112.0,4.0,3.571428571428571,705.5,80.0,48.24428583650749
+"Same months, other states",in relief,69.0,3.0,4.3478260869565215,711.0,78.0,38.08949372832505
+"Same months, other states",not in relief,267.0,48.0,17.97752808988764,698.0,80.0,36.266472052309176
+COVID,in relief,10226.0,22.0,0.21513788382554275,725.0,80.0,47.68225483274649
+COVID,not in relief,338.0,26.0,7.6923076923076925,726.0,78.0,46.96478240652233
